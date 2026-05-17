@@ -2,7 +2,8 @@
 # Binary Cut Pipeline for Tsetlin Machine
 **Iterative Literal Search for Tabular Binary Classification**
 
-Independent research project exploring adaptive binarization for Tsetlin Machines. The pipeline achieves consistent accuracy improvements across 8 benchmark datasets by refining cut-points using automata feedback.
+ Exploring adaptive binarization for Tsetlin Machines. The pipeline achieves consistent accuracy improvements across 8 benchmark datasets by refining cut-points using automata feedback.
+ 
 
 ---
 
